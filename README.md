@@ -1,5 +1,30 @@
 # Olá! Eu sou o Arthur 👋
 
+## ⚽ Minijogo de pênaltis
+
+O jogo está empatado e você tem a última cobrança. O goleiro deu um passo para o canto esquerdo. Onde você vai chutar?
+
+<details>
+<summary>Canto esquerdo</summary>
+
+🧤 Defesa! O goleiro já estava indo para esse lado.
+
+</details>
+
+<details>
+<summary>Centro</summary>
+
+🥅 Na trave! Você bateu forte demais e acertou o travessão.
+
+</details>
+
+<details>
+<summary>Canto direito</summary>
+
+⚽ Gol! Você chutou no contrapé do goleiro e decidiu a partida.
+
+</details>
+
 <img src="https://readme-typing-svg.demolab.com/?lines=Bem-vindo+ao+meu+perfil!;Estudante+de+ADS;Confira+meus+projetos+👇&font=Fira%20Code&center=true&width=440&height=45&color=58a6ff&vCenter=true&pause=1000&size=22" />
 
 ## Sobre mim
@@ -15,8 +40,10 @@
 
 
 ## Projetos em Destaque
-- [**Sistema de vendas em Java**](https://github.com/Arthurolv/sistema-de-venda-em-java) - Um sistema que gerencia vendas e gera relatório de comissões em PDF.
-- [**Loja de SemiJoias**](https://github.com/Arthurolv/aplicativo-loja-de-semijoias) - Uma Loja de SemiJoias em kotlin mo android studio.
+- [**Gerenciador-de-Futebol**](https://github.com/Arthurolv/Gerenciador-de-Futebol) (JavaScript) — Jogo web de gerenciamento de futebol inspirado em Football Manager, Brasfoot e Elifoot. Crie seu clube, comece na Série D e construa a trajetória até a elite nacional.
+- [**ggsaude**](https://github.com/Arthurolv/ggsaude) (JavaScript) — Diário de alimentação e treino com progressão de RPG.
+- [**painel-juridico**](https://github.com/Arthurolv/painel-juridico) (JavaScript) — Painel Jurídico para consultar atendimentos, acompanhar indicadores e exportar relatórios.
+- [**smartprice-tracker-alert-bot**](https://github.com/Arthurolv/smartprice-tracker-alert-bot) (Python) — Pipeline diário de preços da Steam Brasil com SQLite, análise histórica e alertas no Discord.
 
 ## Contato
 - **LinkedIn:** [Arthur Oliveira](https://www.linkedin.com/in/arthur-oliveira-vasconcelos-24b17b214)
