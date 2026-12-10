@@ -1,14 +1,10 @@
 # Olá! Eu sou o Arthur 👋
 
-<br />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake-light.svg" />
   <img src="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake.svg" alt="Animação das contribuições no GitHub" width="100%" />
 </picture>
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Bem-vindo+ao+meu+perfil!;Estudante+de+ADS;Confira+meus+projetos+👇&font=Fira%20Code&center=true&width=440&height=45&color=58a6ff&vCenter=true&pause=1000&size=22" />
 
 ## Sobre mim
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas.
