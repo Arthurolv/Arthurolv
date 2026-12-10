@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f0e5">
+  <title>Cobrinha · Arthur Oliveira</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="snake.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="https://github.com/Arthurolv">← Perfil do Arthur</a>
+      <div class="heading">
+        <h1>Cobrinha</h1>
+        <p class="score">Pontos <output id="score" aria-live="off">0</output></p>
+      </div>
+    </header>
+
+    <canvas id="board" width="384" height="384" role="img" aria-label="Tabuleiro da Cobrinha"></canvas>
+
+    <p id="status" role="status">Pegue os frutos e desvie das paredes e da cauda.</p>
+
+    <div class="controls">
+      <div class="actions">
+        <button id="action" type="button">Jogar</button>
+        <p>Use as setas ou WASD.</p>
+      </div>
+      <div class="directions" role="group" aria-label="Controles de direção">
+        <button type="button" data-direction="up" aria-label="Cima"></button>
+        <button type="button" data-direction="left" aria-label="Esquerda"></button>
+        <button type="button" data-direction="down" aria-label="Baixo"></button>
+        <button type="button" data-direction="right" aria-label="Direita"></button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
