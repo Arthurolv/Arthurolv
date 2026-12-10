@@ -1,8 +1,5 @@
 # Olá! Eu sou o Arthur 👋
 
-## 🐍 Jogo da Cobrinha
-
-[Jogar Cobrinha](https://arthurolv.github.io/Arthurolv/)
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Bem-vindo+ao+meu+perfil!;Estudante+de+ADS;Confira+meus+projetos+👇&font=Fira%20Code&center=true&width=440&height=45&color=58a6ff&vCenter=true&pause=1000&size=22" />
 
