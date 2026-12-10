@@ -2,12 +2,6 @@
 
 [![Prévia do portfólio de Arthur Oliveira, da abertura aos projetos em destaque](assets/portfolio.gif)](https://arthur-oliveira-portfolio.workspace-de-4174.chatgpt.site/)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/arthurevg/arthurevg/output/snake.svg" alt="Animação das contribuições no GitHub" width="100%" />
-</picture>
-
 ## Sobre mim
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas.
 - 💻 Apaixonado por desenvolvimento, tecnologias e cibersegurança.
